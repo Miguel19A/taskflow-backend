@@ -18,6 +18,7 @@ public class UserController {
 
     }
 
+
     @PostMapping
     public User saveUser(@RequestBody User user){
 
@@ -52,5 +53,7 @@ public class UserController {
        return userService.upDate(user, id);
 
     }
+
+
 
 }
